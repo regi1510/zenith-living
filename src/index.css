@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #8a9a86;
+  --color-sand: #d3c5b4;
+  --color-clay: #e3d7c8;
+  --color-alabaster: #faf9f6;
+  --color-charcoal: #2c2c2a;
+  --color-warm: #f7f5f0;
+  --color-accent: #d3c5b4;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-display: 'DM Serif Display', serif;
+}
+
+body {
+  cursor: none;
+  overflow-x: hidden;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hero-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+.text-gradient-apricot {
+  background: linear-gradient(135deg, var(--color-apricot-d) 0%, var(--color-apricot) 40%, #f9ddc0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+@utility perspective-* {
+  perspective: --value(length);
+}
+
+@utility translate-z-* {
+  transform: translateZ(--value(length));
+}
+
+/* Custom Branding for Zenith Living */
+::selection { background-color: var(--color-fuchsia-200, #cbd5e1); color: #000; }
